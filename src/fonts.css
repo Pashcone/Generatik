@@ -1,0 +1,26 @@
+@font-face {
+  font-family: "sf-pro";
+  src: url("./assets/fonts/SFPRODISPLAYREGULAR.OTF") format("otf"),
+       url("./assets/fonts/SFPRODISPLAYREGULAR.OTF") format("otf"),
+       url("./assets/fonts/SFPRODISPLAYREGULAR.OTF") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "sf-pro";
+  src: url("./assets/fonts/SFPRODISPLAYMEDIUM.OTF") format("otf"),
+       url("./assets/fonts/SFPRODISPLAYMEDIUM.OTF") format("otf"),
+       url("./assets/fonts/SFPRODISPLAYMEDIUM.OTF") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "sf-pro";
+  src: url("./assets/fonts/SFPRODISPLAYBOLD.OTF") format("otf"),
+       url("./assets/fonts/SFPRODISPLAYBOLD.OTF") format("otf"),
+       url("./assets/fonts/SFPRODISPLAYBOLD.OTF") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
